@@ -1,0 +1,5 @@
+r
+loadfile out\lcd.hex
+r
+g
+exit
